@@ -1,0 +1,28 @@
+﻿@using WebApplication1.Models;
+@model IEnumerable<StudentModel>
+
+ <button class="mb-3 bg-primary border-0">Add Student</button>
+<table class="table table-bordered table table-striped table-hover">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Roll Number</th>
+            <th>Email Address</th>
+            <th>Student Address</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if(Model != null && Model.Any())
+        {
+            @foreach(var std in Model)
+            {
+                <tr>
+                    <td>@std.Name</td>
+                    <td>@std.RollNumber</td>
+                    <td>@std.Email</td>
+                    <td>@std.Address</td>
+                </tr>
+            }
+        }
+    </tbody>
+</table>
