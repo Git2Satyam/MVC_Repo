@@ -1,7 +1,9 @@
 ﻿@using WebApplication1.Models;
 @model IEnumerable<StudentModel>
 
- <button class="mb-3 bg-primary border-0">Add Student</button>
+
+<a href="@Url.Action("StudentForm", "Student")" class="btn btn-primary mb-3">Add Student</a>
+
 <table class="table table-bordered table table-striped table-hover">
     <thead>
         <tr>
@@ -12,9 +14,9 @@
         </tr>
     </thead>
     <tbody>
-        @if(Model != null && Model.Any())
+        @if (Model != null && Model.Any())
         {
-            @foreach(var std in Model)
+            @foreach (var std in Model)
             {
                 <tr>
                     <td>@std.Name</td>
